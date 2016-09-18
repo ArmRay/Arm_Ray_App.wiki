@@ -7,6 +7,7 @@ Ubuntu 14.04
 * - aws-sdk
 * - karma-cli
 * - grunt
+* Git
 * Maven (for swagger)
 * Java sdk (should install as maven dependency)
 * curl
