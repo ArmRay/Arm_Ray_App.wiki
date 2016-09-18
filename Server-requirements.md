@@ -6,6 +6,7 @@ Ubuntu 14.04
 * npm globals:
 * - aws-sdk
 * - karma-cli
+* - grunt
 * Maven (for swagger)
 * Java sdk (should install as maven dependency)
 * curl
